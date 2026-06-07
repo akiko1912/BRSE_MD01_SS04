@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Tạo form cơ bản với CSS </title>
+</head>
+<body>
+<h1> Liên hệ với chúng tôi </h1>
+<form action="/submit-form" method="post">
+    <label for="name"> Họ và tên: </label> <br>
+    <input type="text" id="name" name="name" required style="width: 300px;"> <br><br>
+
+    <label for="email"> Email: </label> <br>
+    <input type="email" id="email" name="email" required style="width: 300px;"> <br><br>
+
+    <label for="message"> Tin nhắn: </label> <br>
+    <textarea id="message" name="message" rows="5" cols="30" required style="width: 300px;"></textarea> <br><br>
+
+    <button style="background-color: #4CAF50; color: white; text-align: center; padding: 10px 20px; border: none; cursor: pointer; width: 300px;" type="submit"> Gửi </button>
+</body>
+</html>
